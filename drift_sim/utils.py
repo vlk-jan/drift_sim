@@ -154,11 +154,12 @@ CONTACT_STIFFNESS_V2 = (
 # sits above axle - r on rigid ground. This is the datum of the p90 maps of
 # HELHEST v2.0-v2.4.
 HEIGHTMAP_DATUM_OFFSET_V2 = 0.040  # m
-# The same rule on HELHEST v2.5's median maps: paved 0000-0002 incl. held-out
-# 0001, measured driven cells at 1-2 m, 4 s label horizon, contacts from the
-# scan pose: 3.24 cm (20 s block bootstrap 95 % CI 3.17-3.32, n 288,113 cells,
-# 175 blocks; per scene 3.01/3.42/3.23). The same rule gives 3.90 on v2.4.
-HEIGHTMAP_DATUM_OFFSET_V2_MEDIAN = 0.032  # m
+# The same rule on HELHEST v2.5's median maps, measured by DRIFT's
+# scripts/analysis/measure_datum.py on the paved training scenes 0000 and 0002
+# (held-out 0001 left out): measured driven cells at 1-2 m, 4 s label horizon,
+# the loader's windows: 3.42 cm (20 s block bootstrap 95 % CI 3.31-3.52,
+# n 1,116,401 cells, 140 blocks; per scene 3.20/3.50).
+HEIGHTMAP_DATUM_OFFSET_V2_MEDIAN = 0.034  # m
 
 
 def helhest_v2_robot_model() -> "RobotModelConfig":
